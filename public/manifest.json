@@ -1,0 +1,15 @@
+{
+  "short_name": "GingerWays",
+  "name": "Ginger Ways Smart Supply Chain",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#059669",
+  "background_color": "#ffffff"
+}

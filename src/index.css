@@ -1,0 +1,107 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&display=swap');
+
+:root {
+  /* Ginger Ways - Light Palette */
+  --primary: #A35E2D;        /* Warm Ginger */
+  --primary-light: #F8F1EA;  /* Ginger Milk */
+  --accent: #4B7C4B;         /* Sage Path */
+  --accent-light: #EBF2EB;   /* Soft Meadow */
+  --info: #4A6B8A;           /* Slate Water */
+  --info-light: #F0F4F8;
+  --error: #A33A2D;          /* Cayenne */
+  --error-light: #FDF1F0;
+  --text-primary: #2D241E;   /* Roasted Coffee */
+  --text-secondary: #6B5E53; /* Muddy Path */
+  --text-muted: #9C9187;     /* Foggy Gray */
+  --bg-surface: #FDFCF9;     /* Linen */
+  --white: #FFFFFF;
+  --black: #1A1715;          /* Bark */
+  --gray100: #F4F2F0;
+  --gray200: #E7E3E0;
+  --gray400: #B7B0A8;
+  --card: #FFFFFF;
+  --border: rgba(45,36,30,0.08);
+  --literal-black: #0A0A0A;
+  --literal-white: #FFFFFF;
+}
+
+.dark {
+  /* Ginger Ways - Dark Palette */
+  --primary: #D48B4B;        /* Glowing Ginger */
+  --primary-light: #2D1B10;  /* Deep Root */
+  --accent: #75A47F;         /* Forest Mist */
+  --accent-light: #1A241B;
+  --info: #6486A3;
+  --info-light: #151D24;
+  --error: #D45B4B;
+  --error-light: #2D1010;
+  --text-primary: #F2E8DF;   /* Cream Silk */
+  --text-secondary: #B7B0A8; /* Warm Slate */
+  --text-muted: #8A8178;
+  --bg-surface: #12100E;     /* Deep Earth */
+  --white: #1A1715;          /* Bark Surface */
+  --black: #F2E8DF;          /* Silk Contrast */
+  --gray100: #1C1816;
+  --gray200: #2D2826;
+  --gray400: #5C544E;
+  --card: #1C1816;           /* Bark Card */
+  --border: rgba(242,232,223,0.1);
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'DM Sans', sans-serif;
+  background-color: var(--bg-surface);
+  color: var(--text-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+h1, h2, h3, .brand-font {
+  font-family: 'DM Serif Display', serif;
+}
+
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes pulse {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+
+@keyframes glow {
+  0%, 100% { box-shadow: 0 0 20px rgba(26,107,60,0.3); }
+  50% { box-shadow: 0 0 40px rgba(26,107,60,0.6); }
+}
+
+.fade-up { animation: fadeSlideUp 0.5s ease forwards; }
+.fade-up-1 { animation: fadeSlideUp 0.5s 0.1s ease both; }
+.fade-up-2 { animation: fadeSlideUp 0.5s 0.2s ease both; }
+.fade-up-3 { animation: fadeSlideUp 0.5s 0.3s ease both; }
+.fade-up-4 { animation: fadeSlideUp 0.5s 0.4s ease both; }
+
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #E4E4E7;
+  border-radius: 2px;
+}
